@@ -1,0 +1,432 @@
+timestamp,city,site_id,cell_id,kpi,value,threshold,root_cause
+2026-11-02 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.09,85.0,Congestion
+2026-11-02 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,92.43,85.0,Congestion
+2026-11-02 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,90.08,85.0,Congestion
+2026-11-02 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,95.4,85.0,Congestion
+2026-11-02 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,97.17,85.0,Congestion
+2026-11-02 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,96.29,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,92.15,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,96.43,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,94.21,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.05,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,93.98,85.0,Congestion
+2026-11-02 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,95.65,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,98.34,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.24,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,93.31,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,95.76,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,98.34,85.0,Congestion
+2026-11-02 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.0,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM002,MUM002_3,latency_ms,86.63,80.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM008,MUM008_3,latency_ms,80.73,80.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.57,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,95.22,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,98.02,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,94.43,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,94.7,85.0,Congestion
+2026-11-02 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,90.37,85.0,Congestion
+2026-11-03 00:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.0,95.0,Handover Config
+2026-11-03 01:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.96,95.0,Handover Config
+2026-11-03 02:00:00,Nagpur,NAG003,NAG003_3,ho_sr,83.33,95.0,Handover Config
+2026-11-03 03:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.82,95.0,Handover Config
+2026-11-03 04:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.58,95.0,Handover Config
+2026-11-03 05:00:00,Nagpur,NAG003,NAG003_3,ho_sr,87.5,95.0,Handover Config
+2026-11-03 06:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.19,95.0,Handover Config
+2026-11-03 07:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.78,95.0,Handover Config
+2026-11-03 08:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.97,95.0,Handover Config
+2026-11-03 09:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.05,95.0,Handover Config
+2026-11-03 10:00:00,Mumbai,MUM007,MUM007_2,availability,0.0,99.0,Cell Outage
+2026-11-03 10:00:00,Nagpur,NAG003,NAG003_3,ho_sr,83.0,95.0,Handover Config
+2026-11-03 11:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.61,95.0,Handover Config
+2026-11-03 11:00:00,Mumbai,MUM007,MUM007_2,availability,0.0,99.0,Cell Outage
+2026-11-03 12:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.02,95.0,Handover Config
+2026-11-03 12:00:00,Mumbai,MUM007,MUM007_2,availability,0.0,99.0,Cell Outage
+2026-11-03 13:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.21,95.0,Handover Config
+2026-11-03 13:00:00,Mumbai,MUM007,MUM007_2,availability,0.0,99.0,Cell Outage
+2026-11-03 14:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.22,95.0,Handover Config
+2026-11-03 14:00:00,Mumbai,MUM007,MUM007_2,availability,0.0,99.0,Cell Outage
+2026-11-03 15:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.23,95.0,Handover Config
+2026-11-03 16:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.21,95.0,Handover Config
+2026-11-03 17:00:00,Nagpur,NAG003,NAG003_3,ho_sr,87.26,95.0,Handover Config
+2026-11-03 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,90.91,85.0,Congestion
+2026-11-03 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.62,85.0,Congestion
+2026-11-03 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,98.1,85.0,Congestion
+2026-11-03 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,97.69,85.0,Congestion
+2026-11-03 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,92.76,85.0,Congestion
+2026-11-03 18:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.33,95.0,Handover Config
+2026-11-03 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,97.29,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,97.62,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,96.56,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,90.37,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.96,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,98.38,85.0,Congestion
+2026-11-03 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,97.14,85.0,Congestion
+2026-11-03 19:00:00,Nagpur,NAG003,NAG003_3,ho_sr,83.42,95.0,Handover Config
+2026-11-03 20:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.3,95.0,Handover Config
+2026-11-03 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.0,85.0,Congestion
+2026-11-03 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,90.42,85.0,Congestion
+2026-11-03 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,97.65,85.0,Congestion
+2026-11-03 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,91.59,85.0,Congestion
+2026-11-03 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,91.59,85.0,Congestion
+2026-11-03 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,95.0,85.0,Congestion
+2026-11-03 21:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.38,95.0,Handover Config
+2026-11-03 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,98.89,85.0,Congestion
+2026-11-03 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,96.85,85.0,Congestion
+2026-11-03 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,96.31,85.0,Congestion
+2026-11-03 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,95.9,85.0,Congestion
+2026-11-03 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,91.96,85.0,Congestion
+2026-11-03 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,98.33,85.0,Congestion
+2026-11-03 22:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.52,95.0,Handover Config
+2026-11-03 23:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.57,95.0,Handover Config
+2026-11-04 00:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.89,95.0,Handover Config
+2026-11-04 01:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.78,95.0,Handover Config
+2026-11-04 02:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.67,95.0,Handover Config
+2026-11-04 03:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.08,95.0,Handover Config
+2026-11-04 04:00:00,Nagpur,NAG003,NAG003_3,ho_sr,79.17,95.0,Handover Config
+2026-11-04 05:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.33,95.0,Handover Config
+2026-11-04 06:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.27,95.0,Handover Config
+2026-11-04 07:00:00,Nagpur,NAG003,NAG003_3,ho_sr,83.87,95.0,Handover Config
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_1,drop_rate,3.18,1.5,Transport/Backhaul
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.72,1.5,Transport/Backhaul
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_3,drop_rate,3.01,1.5,Transport/Backhaul
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_3,latency_ms,107.99,80.0,Transport/Backhaul
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_2,latency_ms,150.43,80.0,Transport/Backhaul
+2026-11-04 08:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.8,95.0,Handover Config
+2026-11-04 08:00:00,Mumbai,MUM015,MUM015_1,latency_ms,131.6,80.0,Transport/Backhaul
+2026-11-04 09:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.84,95.0,Handover Config
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_2,latency_ms,141.87,80.0,Transport/Backhaul
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_3,drop_rate,5.75,1.5,Transport/Backhaul
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_3,latency_ms,127.22,80.0,Transport/Backhaul
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_1,drop_rate,5.41,1.5,Transport/Backhaul
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_1,latency_ms,154.68,80.0,Transport/Backhaul
+2026-11-04 09:00:00,Mumbai,MUM015,MUM015_2,drop_rate,3.03,1.5,Transport/Backhaul
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_2,latency_ms,132.69,80.0,Transport/Backhaul
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_1,latency_ms,147.24,80.0,Transport/Backhaul
+2026-11-04 10:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.63,95.0,Handover Config
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_3,drop_rate,5.25,1.5,Transport/Backhaul
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_3,latency_ms,139.4,80.0,Transport/Backhaul
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_2,drop_rate,3.84,1.5,Transport/Backhaul
+2026-11-04 10:00:00,Mumbai,MUM015,MUM015_1,drop_rate,5.03,1.5,Transport/Backhaul
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_1,latency_ms,144.56,80.0,Transport/Backhaul
+2026-11-04 11:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.87,95.0,Handover Config
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_2,latency_ms,158.78,80.0,Transport/Backhaul
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.43,1.5,Transport/Backhaul
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_3,drop_rate,5.14,1.5,Transport/Backhaul
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_3,latency_ms,144.85,80.0,Transport/Backhaul
+2026-11-04 11:00:00,Mumbai,MUM015,MUM015_1,drop_rate,3.69,1.5,Transport/Backhaul
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_1,drop_rate,3.83,1.5,Transport/Backhaul
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_3,drop_rate,4.16,1.5,Transport/Backhaul
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.81,1.5,Transport/Backhaul
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_3,latency_ms,148.57,80.0,Transport/Backhaul
+2026-11-04 12:00:00,Nagpur,NAG003,NAG003_3,ho_sr,87.28,95.0,Handover Config
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_2,latency_ms,110.16,80.0,Transport/Backhaul
+2026-11-04 12:00:00,Mumbai,MUM015,MUM015_1,latency_ms,125.9,80.0,Transport/Backhaul
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_1,latency_ms,143.64,80.0,Transport/Backhaul
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_3,latency_ms,120.7,80.0,Transport/Backhaul
+2026-11-04 13:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.8,95.0,Handover Config
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_2,drop_rate,5.78,1.5,Transport/Backhaul
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_3,drop_rate,4.49,1.5,Transport/Backhaul
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_2,latency_ms,148.85,80.0,Transport/Backhaul
+2026-11-04 13:00:00,Mumbai,MUM015,MUM015_1,drop_rate,4.83,1.5,Transport/Backhaul
+2026-11-04 14:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.97,95.0,Handover Config
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_1,drop_rate,4.47,1.5,Transport/Backhaul
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_1,latency_ms,135.35,80.0,Transport/Backhaul
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.18,1.5,Transport/Backhaul
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_2,latency_ms,139.85,80.0,Transport/Backhaul
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_3,drop_rate,3.99,1.5,Transport/Backhaul
+2026-11-04 14:00:00,Mumbai,MUM015,MUM015_3,latency_ms,146.43,80.0,Transport/Backhaul
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_1,latency_ms,138.9,80.0,Transport/Backhaul
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_3,latency_ms,102.69,80.0,Transport/Backhaul
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_1,drop_rate,3.24,1.5,Transport/Backhaul
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.98,1.5,Transport/Backhaul
+2026-11-04 15:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.29,95.0,Handover Config
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_3,drop_rate,3.62,1.5,Transport/Backhaul
+2026-11-04 15:00:00,Mumbai,MUM015,MUM015_2,latency_ms,131.57,80.0,Transport/Backhaul
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_2,latency_ms,138.55,80.0,Transport/Backhaul
+2026-11-04 16:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.38,95.0,Handover Config
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_1,latency_ms,132.31,80.0,Transport/Backhaul
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_3,drop_rate,3.97,1.5,Transport/Backhaul
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_2,drop_rate,4.61,1.5,Transport/Backhaul
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_3,latency_ms,145.01,80.0,Transport/Backhaul
+2026-11-04 16:00:00,Mumbai,MUM015,MUM015_1,drop_rate,5.21,1.5,Transport/Backhaul
+2026-11-04 17:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.27,95.0,Handover Config
+2026-11-04 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.64,85.0,Congestion
+2026-11-04 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,90.77,85.0,Congestion
+2026-11-04 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,93.01,85.0,Congestion
+2026-11-04 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,93.23,85.0,Congestion
+2026-11-04 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,92.0,85.0,Congestion
+2026-11-04 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,96.95,85.0,Congestion
+2026-11-04 18:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.59,95.0,Handover Config
+2026-11-04 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,96.44,85.0,Congestion
+2026-11-04 19:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.68,95.0,Handover Config
+2026-11-04 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,97.11,85.0,Congestion
+2026-11-04 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,91.02,85.0,Congestion
+2026-11-04 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.0,85.0,Congestion
+2026-11-04 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,95.84,85.0,Congestion
+2026-11-04 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,90.37,85.0,Congestion
+2026-11-04 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,94.24,85.0,Congestion
+2026-11-04 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,91.95,85.0,Congestion
+2026-11-04 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,93.22,85.0,Congestion
+2026-11-04 20:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.79,95.0,Handover Config
+2026-11-04 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,92.85,85.0,Congestion
+2026-11-04 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,98.27,85.0,Congestion
+2026-11-04 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,94.08,85.0,Congestion
+2026-11-04 21:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.37,95.0,Handover Config
+2026-11-04 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,92.04,85.0,Congestion
+2026-11-04 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,95.01,85.0,Congestion
+2026-11-04 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,96.78,85.0,Congestion
+2026-11-04 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,92.95,85.0,Congestion
+2026-11-04 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,95.66,85.0,Congestion
+2026-11-04 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,91.83,85.0,Congestion
+2026-11-04 22:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.31,95.0,Handover Config
+2026-11-04 23:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.87,95.0,Handover Config
+2026-11-05 00:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.25,95.0,Handover Config
+2026-11-05 01:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.93,95.0,Handover Config
+2026-11-05 02:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.85,95.0,Handover Config
+2026-11-05 03:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.0,95.0,Handover Config
+2026-11-05 04:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.35,95.0,Handover Config
+2026-11-05 05:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.86,95.0,Handover Config
+2026-11-05 06:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.48,95.0,Handover Config
+2026-11-05 07:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.73,95.0,Handover Config
+2026-11-05 08:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.84,95.0,Handover Config
+2026-11-05 09:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.52,95.0,Handover Config
+2026-11-05 10:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.37,95.0,Handover Config
+2026-11-05 11:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.67,95.0,Handover Config
+2026-11-05 12:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.78,95.0,Handover Config
+2026-11-05 13:00:00,Nagpur,NAG003,NAG003_3,ho_sr,86.8,95.0,Handover Config
+2026-11-05 14:00:00,Nagpur,NAG003,NAG003_3,ho_sr,87.57,95.0,Handover Config
+2026-11-05 15:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.19,95.0,Handover Config
+2026-11-05 16:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.58,95.0,Handover Config
+2026-11-05 17:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.05,95.0,Handover Config
+2026-11-05 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,94.91,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN010,PUN010_3,rrc_ssr,72.87,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,98.48,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN006,PUN006_3,rrc_ssr,79.16,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN006,PUN006_2,rrc_ssr,73.91,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN006,PUN006_1,rrc_ssr,76.08,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN005,PUN005_3,rrc_ssr,79.72,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN002,PUN002_1,rrc_ssr,75.23,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN018,PUN018_2,rrc_ssr,74.75,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN018,PUN018_1,rrc_ssr,75.91,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,98.61,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN013,PUN013_2,rrc_ssr,73.8,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN002,PUN002_2,rrc_ssr,71.64,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN017,PUN017_3,rrc_ssr,78.78,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN018,PUN018_3,rrc_ssr,70.86,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN010,PUN010_2,rrc_ssr,77.13,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN010,PUN010_1,rrc_ssr,76.73,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN019,PUN019_1,rrc_ssr,81.92,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN009,PUN009_1,rrc_ssr,74.49,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN020,PUN020_3,rrc_ssr,77.81,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN009,PUN009_2,rrc_ssr,75.0,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN008,PUN008_2,rrc_ssr,76.12,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN001,PUN001_1,rrc_ssr,80.05,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN020,PUN020_2,rrc_ssr,76.18,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN020,PUN020_1,rrc_ssr,71.17,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,96.81,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN017,PUN017_2,rrc_ssr,80.29,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN008,PUN008_1,rrc_ssr,70.11,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN007,PUN007_2,rrc_ssr,76.74,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN007,PUN007_1,rrc_ssr,81.23,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN001,PUN001_2,rrc_ssr,70.51,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.51,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN019,PUN019_3,rrc_ssr,72.55,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN019,PUN019_2,rrc_ssr,81.39,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN001,PUN001_3,rrc_ssr,73.14,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN009,PUN009_3,rrc_ssr,80.29,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN007,PUN007_3,rrc_ssr,74.64,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN011,PUN011_1,rrc_ssr,80.67,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,97.05,85.0,Congestion
+2026-11-05 18:00:00,Pune,PUN011,PUN011_2,rrc_ssr,78.01,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN003,PUN003_1,rrc_ssr,80.18,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN012,PUN012_2,rrc_ssr,80.52,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN016,PUN016_1,rrc_ssr,78.15,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN003,PUN003_2,rrc_ssr,79.21,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN015,PUN015_3,rrc_ssr,80.18,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN015,PUN015_2,rrc_ssr,74.78,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN003,PUN003_3,rrc_ssr,71.25,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN015,PUN015_1,rrc_ssr,77.24,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN014,PUN014_3,rrc_ssr,74.48,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN004,PUN004_1,rrc_ssr,73.91,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN014,PUN014_2,rrc_ssr,72.61,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN014,PUN014_1,rrc_ssr,71.77,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN012,PUN012_3,rrc_ssr,78.45,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN013,PUN013_3,rrc_ssr,81.49,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN013,PUN013_1,rrc_ssr,78.57,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN016,PUN016_3,rrc_ssr,79.61,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN017,PUN017_1,rrc_ssr,73.81,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN016,PUN016_2,rrc_ssr,75.78,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN008,PUN008_3,rrc_ssr,72.97,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN005,PUN005_2,rrc_ssr,71.59,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN005,PUN005_1,rrc_ssr,77.06,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN011,PUN011_3,rrc_ssr,79.73,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Nagpur,NAG003,NAG003_3,ho_sr,84.08,95.0,Handover Config
+2026-11-05 18:00:00,Pune,PUN004,PUN004_3,rrc_ssr,70.14,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN002,PUN002_3,rrc_ssr,72.47,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN012,PUN012_1,rrc_ssr,75.4,98.5,Core Network (MME/signalling)
+2026-11-05 18:00:00,Pune,PUN004,PUN004_2,rrc_ssr,74.03,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN008,PUN008_1,rrc_ssr,70.07,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,93.6,85.0,Congestion
+2026-11-05 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,91.02,85.0,Congestion
+2026-11-05 19:00:00,Pune,PUN001,PUN001_1,rrc_ssr,79.07,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN004,PUN004_1,rrc_ssr,79.89,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN005,PUN005_1,rrc_ssr,74.13,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,97.91,85.0,Congestion
+2026-11-05 19:00:00,Pune,PUN002,PUN002_2,rrc_ssr,75.09,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN007,PUN007_3,rrc_ssr,77.51,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN003,PUN003_3,rrc_ssr,81.89,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN006,PUN006_3,rrc_ssr,70.69,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN004,PUN004_3,rrc_ssr,80.24,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN008,PUN008_2,rrc_ssr,77.28,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN002,PUN002_1,rrc_ssr,72.91,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN003,PUN003_2,rrc_ssr,81.55,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN004,PUN004_2,rrc_ssr,75.1,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN001,PUN001_2,rrc_ssr,71.25,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN005,PUN005_3,rrc_ssr,81.38,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN003,PUN003_1,rrc_ssr,72.31,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN005,PUN005_2,rrc_ssr,77.68,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN001,PUN001_3,rrc_ssr,77.89,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN006,PUN006_1,rrc_ssr,72.04,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN002,PUN002_3,rrc_ssr,80.87,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN006,PUN006_2,rrc_ssr,81.2,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,93.05,85.0,Congestion
+2026-11-05 19:00:00,Pune,PUN007,PUN007_2,rrc_ssr,78.15,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN007,PUN007_1,rrc_ssr,73.91,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN020,PUN020_3,rrc_ssr,77.33,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN009,PUN009_2,rrc_ssr,76.37,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN011,PUN011_1,rrc_ssr,77.48,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN011,PUN011_2,rrc_ssr,75.68,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN011,PUN011_3,rrc_ssr,74.11,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN012,PUN012_1,rrc_ssr,81.43,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Nagpur,NAG003,NAG003_3,ho_sr,81.08,95.0,Handover Config
+2026-11-05 19:00:00,Pune,PUN012,PUN012_2,rrc_ssr,74.84,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN012,PUN012_3,rrc_ssr,80.22,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN013,PUN013_1,rrc_ssr,80.69,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN013,PUN013_2,rrc_ssr,72.34,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN013,PUN013_3,rrc_ssr,76.92,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN014,PUN014_1,rrc_ssr,77.85,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN014,PUN014_2,rrc_ssr,80.98,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN014,PUN014_3,rrc_ssr,74.97,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN015,PUN015_1,rrc_ssr,80.34,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN008,PUN008_3,rrc_ssr,77.63,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN015,PUN015_2,rrc_ssr,79.8,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN016,PUN016_1,rrc_ssr,70.33,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN016,PUN016_2,rrc_ssr,76.03,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN016,PUN016_3,rrc_ssr,72.31,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN017,PUN017_1,rrc_ssr,72.71,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN017,PUN017_2,rrc_ssr,79.91,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN017,PUN017_3,rrc_ssr,77.73,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN018,PUN018_1,rrc_ssr,81.03,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN018,PUN018_2,rrc_ssr,72.61,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN018,PUN018_3,rrc_ssr,72.35,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN019,PUN019_1,rrc_ssr,75.3,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN019,PUN019_2,rrc_ssr,80.86,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN019,PUN019_3,rrc_ssr,80.37,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN020,PUN020_1,rrc_ssr,77.99,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN020,PUN020_2,rrc_ssr,77.59,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN015,PUN015_3,rrc_ssr,79.73,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,90.18,85.0,Congestion
+2026-11-05 19:00:00,Pune,PUN009,PUN009_1,rrc_ssr,78.65,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,96.35,85.0,Congestion
+2026-11-05 19:00:00,Pune,PUN010,PUN010_2,rrc_ssr,70.53,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN010,PUN010_1,rrc_ssr,70.68,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN010,PUN010_3,rrc_ssr,78.96,98.5,Core Network (MME/signalling)
+2026-11-05 19:00:00,Pune,PUN009,PUN009_3,rrc_ssr,80.15,98.5,Core Network (MME/signalling)
+2026-11-05 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,91.45,85.0,Congestion
+2026-11-05 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.25,85.0,Congestion
+2026-11-05 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,97.37,85.0,Congestion
+2026-11-05 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.5,85.0,Congestion
+2026-11-05 20:00:00,Nagpur,NAG003,NAG003_3,ho_sr,82.0,95.0,Handover Config
+2026-11-05 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,92.98,85.0,Congestion
+2026-11-05 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,98.14,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,90.22,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,95.93,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM008,MUM008_3,latency_ms,81.69,80.0,Congestion
+2026-11-05 21:00:00,Nagpur,NAG003,NAG003_3,ho_sr,85.63,95.0,Handover Config
+2026-11-05 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.26,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,90.86,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,92.81,85.0,Congestion
+2026-11-05 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,90.09,85.0,Congestion
+2026-11-05 22:00:00,Nagpur,NAG003,NAG003_3,ho_sr,83.58,95.0,Handover Config
+2026-11-05 23:00:00,Nagpur,NAG003,NAG003_3,ho_sr,80.56,95.0,Handover Config
+2026-11-06 02:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 03:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 04:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 05:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 06:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 07:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 08:00:00,Nagpur,NAG014,NAG014_1,availability,0.0,99.0,Cell Outage
+2026-11-06 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,98.65,85.0,Congestion
+2026-11-06 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,92.14,85.0,Congestion
+2026-11-06 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.69,85.0,Congestion
+2026-11-06 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,92.43,85.0,Congestion
+2026-11-06 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,97.78,85.0,Congestion
+2026-11-06 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,95.76,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,98.27,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,90.15,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,96.1,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,97.36,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.13,85.0,Congestion
+2026-11-06 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,92.04,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,96.39,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,91.4,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,90.13,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,97.27,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,98.34,85.0,Congestion
+2026-11-06 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,95.72,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.38,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,94.75,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.91,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,98.72,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,92.94,85.0,Congestion
+2026-11-06 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,91.79,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,92.58,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.57,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,97.07,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.31,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,96.61,85.0,Congestion
+2026-11-07 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,98.27,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,98.59,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM011,MUM011_2,latency_ms,81.76,80.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,94.52,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,91.83,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,93.14,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,92.18,85.0,Congestion
+2026-11-07 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,90.26,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,94.85,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,95.66,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,94.59,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,91.87,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,92.91,85.0,Congestion
+2026-11-07 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,94.24,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,90.13,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.52,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,95.79,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,90.79,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,97.23,85.0,Congestion
+2026-11-07 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,92.68,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM001,MUM001_3,prb_util,94.12,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM002,MUM002_3,prb_util,90.28,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM008,MUM008_2,prb_util,97.02,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM011,MUM011_2,prb_util,94.51,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM008,MUM008_3,prb_util,94.82,85.0,Congestion
+2026-11-08 18:00:00,Mumbai,MUM004,MUM004_3,prb_util,90.75,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM011,MUM011_2,prb_util,98.75,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM001,MUM001_3,prb_util,97.88,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM008,MUM008_2,prb_util,93.67,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM002,MUM002_3,prb_util,97.04,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM008,MUM008_3,prb_util,92.13,85.0,Congestion
+2026-11-08 19:00:00,Mumbai,MUM004,MUM004_3,prb_util,95.65,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM002,MUM002_3,prb_util,98.46,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM008,MUM008_3,prb_util,90.15,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM001,MUM001_3,prb_util,96.27,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM004,MUM004_3,prb_util,96.16,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM008,MUM008_2,latency_ms,82.89,80.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM011,MUM011_2,prb_util,98.49,85.0,Congestion
+2026-11-08 20:00:00,Mumbai,MUM008,MUM008_2,prb_util,90.36,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM008,MUM008_2,prb_util,94.6,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM002,MUM002_3,prb_util,93.41,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM008,MUM008_3,prb_util,97.0,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM004,MUM004_3,prb_util,92.37,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM011,MUM011_2,prb_util,93.67,85.0,Congestion
+2026-11-08 21:00:00,Mumbai,MUM001,MUM001_3,prb_util,93.87,85.0,Congestion
