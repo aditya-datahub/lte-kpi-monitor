@@ -1,0 +1,4 @@
+city,rrc_ssr_pct,drop_rate_pct,avg_prb_util,avg_dl_mbps
+Mumbai,99.51,0.51,44.8,33.7
+Nagpur,99.48,0.5,26.3,38.5
+Pune,99.06,0.5,37.2,35.7
